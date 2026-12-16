@@ -11,7 +11,7 @@
 <nav><a href="index.html">Timberly</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-data.html">Delete your data</a></nav>
 <div class="card">
 <h1>Privacy Policy: Timberly</h1>
-<p class="muted">Last updated: 9 December 2026</p>
+<p class="muted">Last updated: 16 December 2026</p>
 <p>Afex Digital ("we", "us") makes the mobile app Wood Craft Timberly (the "App"). This policy explains what information the App handles and the choices you have.</p>
 <p>Contact: <a href="mailto:support@afexdigital.com">support@afexdigital.com</a></p>
 <h2>1. Summary</h2>
@@ -19,7 +19,7 @@
 <li>You can use the App without creating an account. We do not ask for your email, phone number or location.</li>
 <li>Your quiz answers, projects, progress and wood photos stay on your device.</li>
 <li>The App shows no ads and does not read your advertising ID.</li>
-<li>The App does not collect usage statistics or crash reports.</li>
+<li>From version 1.0.1 the App sends anonymous usage statistics and crash reports to Google Firebase so we can fix problems and improve the App. They are tied to a random app identifier, not to your name or email.</li>
 </ul>
 <h2>2. Information stored only on your device</h2>
 <ul>
@@ -27,9 +27,14 @@
 <li>Saved plans, the steps and cuts you have ticked off, completed lessons and your chosen units.</li>
 <li>Wood identification: the photo you take or choose is analyzed on your device for color and grain. The photo is never uploaded. Your recent results (species name, date and a copy of the photo) are kept on your device so you can look at them again.</li>
 </ul>
-<p>This information is never sent to us. Uninstalling the App or clearing its data deletes it.</p>
+<p>This information is never sent to us: the usage statistics described below record which screens and features are used, not your answers, your first name or your photos. Uninstalling the App or clearing its data deletes it.</p>
 <h2>3. Information collected automatically</h2>
-<p>None. This version of the App does not collect analytics or crash reports, shows no advertising and does not read your advertising ID. Nothing you do in the App is sent to us or to anyone else.</p>
+<p>Version 1.0.0 collects nothing. From version 1.0.1 the App uses two Google Firebase services:</p>
+<ul>
+<li><strong>Firebase Analytics</strong>: which screens you open and which features you use (for example opening a plan, finishing a lesson or running the wood identifier), together with general device information such as device model, operating system version, language, country and app version. This is linked to a random app-instance identifier.</li>
+<li><strong>Firebase Crashlytics</strong>: when the App crashes, a crash report with the error details, device model, operating system version and a random installation identifier.</li>
+</ul>
+<p>We use this only to understand how the App is used and to fix faults. We do not sell it and do not use it for advertising. The App shows no advertising and does not read your advertising ID. Google processes this data on our behalf under the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>. Analytics data is kept for up to 14 months and crash reports for 90 days.</p>
 <h2>4. Camera and photos</h2>
 <p>The camera or photo picker opens only when you tap "Take a photo" or "Choose from gallery" in the wood identifier. The App receives only the single picture you take or select.</p>
 <h2>5. Other network use</h2>
