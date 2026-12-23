@@ -15,3 +15,4 @@ p,li{color:#E9DDE4}
 li{margin-bottom:8px}
 a{color:var(--butter)}
 a:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+footer{max-width:760px;margin:0 auto;padding:0 20px 40px;color:var(--muted);font-size:15px}
